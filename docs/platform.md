@@ -2,7 +2,7 @@
 
 Galaxy API 将网页采集工具、数据管理、分析报告和 API 接入放在同一平台。内容研究、运营和分析人员可以通过界面完成采集与整理，开发者则可以调用接口连接自己的系统。
 
-[进入工作台](https://galaxysapi.com/platform?utm_source=github&utm_medium=docs&utm_campaign=xiaohongshu) · [注册账号](https://galaxysapi.com/login?mode=register&utm_source=github&utm_medium=docs&utm_campaign=xiaohongshu) · [API 文档](https://galaxysapi.com/api-docs/?utm_source=github&utm_medium=docs&utm_campaign=xiaohongshu)
+[进入工作台](https://galaxysapi.com/platform?utm_source=github&utm_medium=docs&utm_campaign=galaxyapi) · [注册账号](https://galaxysapi.com/login?mode=register&utm_source=github&utm_medium=docs&utm_campaign=galaxyapi) · [API 文档](https://galaxysapi.com/api-docs/?utm_source=github&utm_medium=docs&utm_campaign=galaxyapi)
 
 [![平台功能预览：工作台、数据中心、笔记预览、API 测试、评论分析、概览](../assets/screenshots/platform-overview.png)](../assets/screenshots/platform-overview.png)
 
@@ -34,7 +34,7 @@ Galaxy API 将网页采集工具、数据管理、分析报告和 API 接入放�
 
 当前评论分析面向小红书美妆、个护类目。报告中的异常评论判断、用户信号和行动建议应结合业务背景理解。
 
-[查看完整评论报告示例](https://galaxysapi.com/api/reports/sample?utm_source=github&utm_medium=docs&utm_campaign=xiaohongshu)
+[查看完整评论报告示例](https://galaxysapi.com/api/reports/sample?utm_source=github&utm_medium=docs&utm_campaign=galaxyapi)
 
 ## 5. 视频内容分析：复盘表达方式
 
@@ -42,13 +42,13 @@ Galaxy API 将网页采集工具、数据管理、分析报告和 API 接入放�
 
 内容分析当前支持视频口播，图文暂不支持；无法访问或无法获取口播的视频需联系平台处理。缺失的公开指标会标记为未获取。
 
-[查看完整内容报告示例](https://galaxysapi.com/api/reports/content-sample?utm_source=github&utm_medium=docs&utm_campaign=xiaohongshu)
+[查看完整内容报告示例](https://galaxysapi.com/api/reports/content-sample?utm_source=github&utm_medium=docs&utm_campaign=galaxyapi)
 
-评论与内容报告均在提交数据、确认订单后，由分析人员处理、复核和交付。可在 [控制台 → 数据分析](https://galaxysapi.com/console/comment-reports?utm_source=github&utm_medium=docs&utm_campaign=xiaohongshu) 跟踪状态、查看和下载已交付文件。
+评论与内容报告均在提交数据、确认订单后，由分析人员处理、复核和交付。可在 [控制台 → 数据分析](https://galaxysapi.com/console/comment-reports?utm_source=github&utm_medium=docs&utm_campaign=galaxyapi) 跟踪状态、查看和下载已交付文件。
 
 ## 6. 开发者接入
 
-小红书 App、Web 和蒲公英接口用于连接自有业务系统。仓库中的 Python、Node.js、cURL 示例提供请求方式、参数传递和响应检查；控制台提供密钥管理与调用记录。
+小红书 App 和蒲公英接口用于连接自有业务系统。仓库中的 Python、Node.js、cURL 示例提供请求方式、参数传递和响应检查；控制台提供密钥管理与调用记录。
 
 [API 快速开始](quickstart.md) · [接口目录](endpoints.md) · [运行示例](../examples/README.md)
 

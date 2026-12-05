@@ -5,9 +5,9 @@
 </p>
 
 <p align="center">
-  <a href="https://galaxysapi.com/login?mode=register&utm_source=github&utm_medium=readme&utm_campaign=xiaohongshu"><img src="https://img.shields.io/badge/免费注册-1f883d?style=for-the-badge" alt="免费注册"></a>
-  <a href="https://galaxysapi.com/platform?utm_source=github&utm_medium=readme&utm_campaign=xiaohongshu"><img src="https://img.shields.io/badge/进入工作台-24292f?style=for-the-badge" alt="进入工作台"></a>
-  <a href="https://galaxysapi.com/api-docs/?utm_source=github&utm_medium=readme&utm_campaign=xiaohongshu"><img src="https://img.shields.io/badge/API_文档-0969da?style=for-the-badge" alt="API 文档"></a>
+  <a href="https://galaxysapi.com/login?mode=register&utm_source=github&utm_medium=readme&utm_campaign=galaxyapi"><img src="https://img.shields.io/badge/免费注册-1f883d?style=for-the-badge" alt="免费注册"></a>
+  <a href="https://galaxysapi.com/platform?utm_source=github&utm_medium=readme&utm_campaign=galaxyapi"><img src="https://img.shields.io/badge/进入工作台-24292f?style=for-the-badge" alt="进入工作台"></a>
+  <a href="https://galaxysapi.com/api-docs/?utm_source=github&utm_medium=readme&utm_campaign=galaxyapi"><img src="https://img.shields.io/badge/API_文档-0969da?style=for-the-badge" alt="API 文档"></a>
 </p>
 
 <table align="center">
@@ -68,11 +68,11 @@
 | **适用人群** | 运营、市场、研究 | 需要结论的团队 | 开发者、数据团队 |
 | **是否编程** | 不需要 | 不需要 | 需要 |
 | **交付内容** | 表格数据、Excel / CSV、素材 | 评论分析、视频内容分析报告 | JSON，接入自有系统 |
-| **入口** | [打开工作台 →](https://galaxysapi.com/platform?utm_source=github&utm_medium=readme&utm_campaign=xiaohongshu) | [看报告示例 →](https://galaxysapi.com/api/reports/sample?utm_source=github&utm_medium=readme&utm_campaign=xiaohongshu) | [看 API 文档 →](https://galaxysapi.com/api-docs/?utm_source=github&utm_medium=readme&utm_campaign=xiaohongshu) |
+| **入口** | [打开工作台 →](https://galaxysapi.com/platform?utm_source=github&utm_medium=readme&utm_campaign=galaxyapi) | [看报告示例 →](https://galaxysapi.com/api/reports/sample?utm_source=github&utm_medium=readme&utm_campaign=galaxyapi) | [看 API 文档 →](https://galaxysapi.com/api-docs/?utm_source=github&utm_medium=readme&utm_campaign=galaxyapi) |
 
 ## 💰 价格
 
-**源头资源，价格低廉：常用接口 ¥0.02 / 次，失败请求不计费，没有月费。** 注册即送 ¥1 体验金，[查看完整价格 →](https://galaxysapi.com/api-docs/?utm_source=github&utm_medium=readme&utm_campaign=xiaohongshu#pricing)
+**源头资源，价格低廉：常用接口 ¥0.02 / 次，失败请求不计费，没有月费。** 注册即送 ¥1 体验金，[查看完整价格 →](https://galaxysapi.com/api-docs/?utm_source=github&utm_medium=readme&utm_campaign=galaxyapi#pricing)
 
 ## ⚖️ 方案对比
 
@@ -105,7 +105,7 @@ python3 examples/python/call.py search --demo --csv output/demo.csv
 
 <br>
 
-API Key 在控制台 [API 密钥](https://galaxysapi.com/console/api-keys?utm_source=github&utm_medium=readme&utm_campaign=xiaohongshu) 页面创建，直接放在 `Authorization` 请求头中，不加 `Bearer ` 前缀。示例脚本支持 Python 3.10+ / Node.js 22+，只用标准库。
+API Key 在控制台 [API 密钥](https://galaxysapi.com/console/api-keys?utm_source=github&utm_medium=readme&utm_campaign=galaxyapi) 页面创建，直接放在 `Authorization` 请求头中，不加 `Bearer ` 前缀。示例脚本支持 Python 3.10+ / Node.js 22+，只用标准库。
 
 ```bash
 export GALAXY_API_KEY='你的_API_Key'
@@ -154,16 +154,16 @@ node examples/node/call.mjs pgy --user_id YOUR_USER_ID
 <br>
 
 <p align="center">
-  <a href="https://galaxysapi.com/login?mode=register&utm_source=github&utm_medium=readme&utm_campaign=xiaohongshu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cta-dark.svg"><img src="assets/cta.svg" alt="注册即送 1 元体验金，约可发起 50 次请求 · 免费注册" width="100%"></picture></a>
+  <a href="https://galaxysapi.com/login?mode=register&utm_source=github&utm_medium=readme&utm_campaign=galaxyapi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cta-dark.svg"><img src="assets/cta.svg" alt="注册即送 1 元体验金，约可发起 50 次请求 · 免费注册" width="100%"></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://galaxysapi.com/guides/xiaohongshu-comment-collection?utm_source=github&utm_medium=readme&utm_campaign=xiaohongshu">评论采集教程</a> ·
-  <a href="https://galaxysapi.com/guides/xiaohongshu-excel-export?utm_source=github&utm_medium=readme&utm_campaign=xiaohongshu">导出 Excel 教程</a> ·
-  <a href="https://galaxysapi.com/guides/xiaohongshu-comment-analysis?utm_source=github&utm_medium=readme&utm_campaign=xiaohongshu">评论分析教程</a> ·
-  <a href="https://galaxysapi.com/guides/xiaohongshu-api-integration?utm_source=github&utm_medium=readme&utm_campaign=xiaohongshu">API 接入教程</a> ·
+  <a href="https://galaxysapi.com/guides/xiaohongshu-comment-collection?utm_source=github&utm_medium=readme&utm_campaign=galaxyapi">评论采集教程</a> ·
+  <a href="https://galaxysapi.com/guides/xiaohongshu-excel-export?utm_source=github&utm_medium=readme&utm_campaign=galaxyapi">导出 Excel 教程</a> ·
+  <a href="https://galaxysapi.com/guides/xiaohongshu-comment-analysis?utm_source=github&utm_medium=readme&utm_campaign=galaxyapi">评论分析教程</a> ·
+  <a href="https://galaxysapi.com/guides/xiaohongshu-api-integration?utm_source=github&utm_medium=readme&utm_campaign=galaxyapi">API 接入教程</a> ·
   <a href="https://github.com/luckfexuanxuan-code/galaxyapi/issues">提交 Issue</a>
-  <br><sub>示例代码基于 <a href="LICENSE">MIT</a> 许可开源 · 平台服务按 <a href="https://galaxysapi.com/?utm_source=github&utm_medium=readme&utm_campaign=xiaohongshu">galaxysapi.com</a> 规则计费</sub>
+  <br><sub>示例代码基于 <a href="LICENSE">MIT</a> 许可开源 · 平台服务按 <a href="https://galaxysapi.com/?utm_source=github&utm_medium=readme&utm_campaign=galaxyapi">galaxysapi.com</a> 规则计费</sub>
 </p>
 
 最后更新：2026-12-05

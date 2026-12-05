@@ -5,9 +5,9 @@
 </p>
 
 <p align="center">
-  <a href="https://galaxysapi.com/login?mode=register&utm_source=github&utm_medium=readme&utm_campaign=xiaohongshu"><img src="https://img.shields.io/badge/Sign_up_free-1f883d?style=for-the-badge" alt="Sign up free"></a>
-  <a href="https://galaxysapi.com/platform?utm_source=github&utm_medium=readme&utm_campaign=xiaohongshu"><img src="https://img.shields.io/badge/Open_workbench-24292f?style=for-the-badge" alt="Open workbench"></a>
-  <a href="https://galaxysapi.com/api-docs/?utm_source=github&utm_medium=readme&utm_campaign=xiaohongshu"><img src="https://img.shields.io/badge/API_docs-0969da?style=for-the-badge" alt="API docs"></a>
+  <a href="https://galaxysapi.com/login?mode=register&utm_source=github&utm_medium=readme&utm_campaign=galaxyapi"><img src="https://img.shields.io/badge/Sign_up_free-1f883d?style=for-the-badge" alt="Sign up free"></a>
+  <a href="https://galaxysapi.com/platform?utm_source=github&utm_medium=readme&utm_campaign=galaxyapi"><img src="https://img.shields.io/badge/Open_workbench-24292f?style=for-the-badge" alt="Open workbench"></a>
+  <a href="https://galaxysapi.com/api-docs/?utm_source=github&utm_medium=readme&utm_campaign=galaxyapi"><img src="https://img.shields.io/badge/API_docs-0969da?style=for-the-badge" alt="API docs"></a>
 </p>
 
 <table align="center">
@@ -68,11 +68,11 @@
 | **Best for** | Operations, marketing, research | Teams that need conclusions | Developers, data teams |
 | **Code** | Not needed | Not needed | Needed |
 | **Output** | Tables, Excel / CSV, media assets | Comment and video content analysis | JSON for your own systems |
-| **Start** | [Open workbench →](https://galaxysapi.com/platform?utm_source=github&utm_medium=readme&utm_campaign=xiaohongshu) | [Sample report →](https://galaxysapi.com/api/reports/sample?utm_source=github&utm_medium=readme&utm_campaign=xiaohongshu) | [API docs →](https://galaxysapi.com/api-docs/?utm_source=github&utm_medium=readme&utm_campaign=xiaohongshu) |
+| **Start** | [Open workbench →](https://galaxysapi.com/platform?utm_source=github&utm_medium=readme&utm_campaign=galaxyapi) | [Sample report →](https://galaxysapi.com/api/reports/sample?utm_source=github&utm_medium=readme&utm_campaign=galaxyapi) | [API docs →](https://galaxysapi.com/api-docs/?utm_source=github&utm_medium=readme&utm_campaign=galaxyapi) |
 
 ## 💰 Pricing
 
-**Low prices, straight from the source: ¥0.02 per request for common endpoints, failed requests free, no monthly fee.** New accounts get ¥1 free credit. [Full pricing →](https://galaxysapi.com/api-docs/?utm_source=github&utm_medium=readme&utm_campaign=xiaohongshu#pricing)
+**Low prices, straight from the source: ¥0.02 per request for common endpoints, failed requests free, no monthly fee.** New accounts get ¥1 free credit. [Full pricing →](https://galaxysapi.com/api-docs/?utm_source=github&utm_medium=readme&utm_campaign=galaxyapi#pricing)
 
 ## ⚖️ Comparison
 
@@ -105,7 +105,7 @@ python3 examples/python/call.py search --demo --csv output/demo.csv
 
 <br>
 
-Create a key on the console [API keys](https://galaxysapi.com/console/api-keys?utm_source=github&utm_medium=readme&utm_campaign=xiaohongshu) page and put it in the `Authorization` header as-is (no `Bearer ` prefix). The scripts need Python 3.10+ / Node.js 22+ and use the standard library only.
+Create a key on the console [API keys](https://galaxysapi.com/console/api-keys?utm_source=github&utm_medium=readme&utm_campaign=galaxyapi) page and put it in the `Authorization` header as-is (no `Bearer ` prefix). The scripts need Python 3.10+ / Node.js 22+ and use the standard library only.
 
 ```bash
 export GALAXY_API_KEY='your_api_key'
@@ -154,14 +154,14 @@ node examples/node/call.mjs pgy --user_id YOUR_USER_ID
 <br>
 
 <p align="center">
-  <a href="https://galaxysapi.com/login?mode=register&utm_source=github&utm_medium=readme&utm_campaign=xiaohongshu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cta.en-dark.svg"><img src="assets/cta.en.svg" alt="Get CNY 1 free credit on sign-up, about 50 requests · Sign up free" width="100%"></picture></a>
+  <a href="https://galaxysapi.com/login?mode=register&utm_source=github&utm_medium=readme&utm_campaign=galaxyapi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cta.en-dark.svg"><img src="assets/cta.en.svg" alt="Get CNY 1 free credit on sign-up, about 50 requests · Sign up free" width="100%"></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://galaxysapi.com/guides/xiaohongshu-comment-collection?utm_source=github&utm_medium=readme&utm_campaign=xiaohongshu">Comment collection</a> ·
-  <a href="https://galaxysapi.com/guides/xiaohongshu-excel-export?utm_source=github&utm_medium=readme&utm_campaign=xiaohongshu">Excel export</a> ·
-  <a href="https://galaxysapi.com/guides/xiaohongshu-comment-analysis?utm_source=github&utm_medium=readme&utm_campaign=xiaohongshu">Comment analysis</a> ·
-  <a href="https://galaxysapi.com/guides/xiaohongshu-api-integration?utm_source=github&utm_medium=readme&utm_campaign=xiaohongshu">API integration</a> ·
+  <a href="https://galaxysapi.com/guides/xiaohongshu-comment-collection?utm_source=github&utm_medium=readme&utm_campaign=galaxyapi">Comment collection</a> ·
+  <a href="https://galaxysapi.com/guides/xiaohongshu-excel-export?utm_source=github&utm_medium=readme&utm_campaign=galaxyapi">Excel export</a> ·
+  <a href="https://galaxysapi.com/guides/xiaohongshu-comment-analysis?utm_source=github&utm_medium=readme&utm_campaign=galaxyapi">Comment analysis</a> ·
+  <a href="https://galaxysapi.com/guides/xiaohongshu-api-integration?utm_source=github&utm_medium=readme&utm_campaign=galaxyapi">API integration</a> ·
   <a href="https://github.com/luckfexuanxuan-code/galaxyapi/issues">Open an Issue</a>
-  <br><sub>Guides are in Chinese · Example code under the <a href="LICENSE">MIT</a> license · Platform services billed per <a href="https://galaxysapi.com/?utm_source=github&utm_medium=readme&utm_campaign=xiaohongshu">galaxysapi.com</a> rules</sub>
+  <br><sub>Guides are in Chinese · Example code under the <a href="LICENSE">MIT</a> license · Platform services billed per <a href="https://galaxysapi.com/?utm_source=github&utm_medium=readme&utm_campaign=galaxyapi">galaxysapi.com</a> rules</sub>
 </p>
