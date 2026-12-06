@@ -96,7 +96,7 @@ curl -G 'https://api.galaxysapi.com/api/search_note_v1' \
 还没有 Key？先跑离线演示，不发请求、不收费：
 
 ```bash
-git clone https://github.com/luckfexuanxuan-code/galaxyapi.git && cd galaxyapi
+git clone https://github.com/galaxyasl/galaxyapi.git && cd galaxyapi
 python3 examples/python/call.py search --demo --csv output/demo.csv
 ```
 
@@ -162,7 +162,7 @@ node examples/node/call.mjs pgy --user_id YOUR_USER_ID
   <a href="https://galaxysapi.com/guides/xiaohongshu-excel-export?utm_source=github&utm_medium=readme&utm_campaign=galaxyapi">导出 Excel 教程</a> ·
   <a href="https://galaxysapi.com/guides/xiaohongshu-comment-analysis?utm_source=github&utm_medium=readme&utm_campaign=galaxyapi">评论分析教程</a> ·
   <a href="https://galaxysapi.com/guides/xiaohongshu-api-integration?utm_source=github&utm_medium=readme&utm_campaign=galaxyapi">API 接入教程</a> ·
-  <a href="https://github.com/luckfexuanxuan-code/galaxyapi/issues">提交 Issue</a>
+  <a href="https://github.com/galaxyasl/galaxyapi/issues">提交 Issue</a>
   <br><sub>示例代码基于 <a href="LICENSE">MIT</a> 许可开源 · 平台服务按 <a href="https://galaxysapi.com/?utm_source=github&utm_medium=readme&utm_campaign=galaxyapi">galaxysapi.com</a> 规则计费</sub>
 </p>
 
